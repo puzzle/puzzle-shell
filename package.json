@@ -63,7 +63,7 @@
     "@storybook/addon-docs": "10.6.9",
     "@storybook/addon-links": "10.6.9",
     "@storybook/web-components-vite": "10.6.9",
-    "@trivago/prettier-plugin-sort-imports": "6.0.2",
+    "@trivago/prettier-plugin-sort-imports": "6.0.3",
     "eslint": "10.15.0",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-lit-a11y": "5.1.3",
