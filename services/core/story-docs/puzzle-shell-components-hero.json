@@ -1,0 +1,27 @@
+{
+  "components": {
+    "puzzle-shell-components-hero": {
+      "id": "puzzle-shell-components-hero",
+      "name": "Hero",
+      "path": "./src/stories/components/Hero.stories.ts",
+      "stories": {
+        "puzzle-shell-components-hero--default": {
+          "id": "puzzle-shell-components-hero--default",
+          "name": "Default",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-hero--long-slogan": {
+          "id": "puzzle-shell-components-hero--long-slogan",
+          "name": "Long Slogan",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-hero--short-title-tall-logo": {
+          "id": "puzzle-shell-components-hero--short-title-tall-logo",
+          "name": "Short Title Tall Logo",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

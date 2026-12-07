@@ -1,0 +1,17 @@
+{
+  "components": {
+    "puzzle-shell-examples-content-app-with-search": {
+      "id": "puzzle-shell-examples-content-app-with-search",
+      "name": "Content app with search",
+      "path": "./src/stories/examples/ContentAppWithSearch.stories.ts",
+      "stories": {
+        "puzzle-shell-examples-content-app-with-search--default": {
+          "id": "puzzle-shell-examples-content-app-with-search--default",
+          "name": "Content app with search",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

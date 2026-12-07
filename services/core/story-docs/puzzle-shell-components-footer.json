@@ -1,0 +1,42 @@
+{
+  "components": {
+    "puzzle-shell-components-footer": {
+      "id": "puzzle-shell-components-footer",
+      "name": "Footer",
+      "path": "./src/stories/components/Footer.stories.ts",
+      "stories": {
+        "puzzle-shell-components-footer--start-center-end": {
+          "id": "puzzle-shell-components-footer--start-center-end",
+          "name": "Start Center End",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-footer--start": {
+          "id": "puzzle-shell-components-footer--start",
+          "name": "Start",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-footer--center": {
+          "id": "puzzle-shell-components-footer--center",
+          "name": "Center",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-footer--end": {
+          "id": "puzzle-shell-components-footer--end",
+          "name": "End",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-footer--start-end": {
+          "id": "puzzle-shell-components-footer--start-end",
+          "name": "Start End",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-footer--unnamed": {
+          "id": "puzzle-shell-components-footer--unnamed",
+          "name": "Unnamed",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

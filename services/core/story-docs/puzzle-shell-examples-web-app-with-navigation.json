@@ -1,0 +1,17 @@
+{
+  "components": {
+    "puzzle-shell-examples-web-app-with-navigation": {
+      "id": "puzzle-shell-examples-web-app-with-navigation",
+      "name": "Web app with navigation",
+      "path": "./src/stories/examples/WebAppWithNav.stories.ts",
+      "stories": {
+        "puzzle-shell-examples-web-app-with-navigation--default": {
+          "id": "puzzle-shell-examples-web-app-with-navigation--default",
+          "name": "Web app with navigation",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

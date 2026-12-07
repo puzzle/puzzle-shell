@@ -1,0 +1,17 @@
+{
+  "components": {
+    "puzzle-shell-examples-welcome-page": {
+      "id": "puzzle-shell-examples-welcome-page",
+      "name": "Welcome page",
+      "path": "./src/stories/examples/WelcomePage.stories.ts",
+      "stories": {
+        "puzzle-shell-examples-welcome-page--default": {
+          "id": "puzzle-shell-examples-welcome-page--default",
+          "name": "Welcome page",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

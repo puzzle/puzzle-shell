@@ -1,0 +1,27 @@
+{
+  "components": {
+    "puzzle-shell-components-topbar": {
+      "id": "puzzle-shell-components-topbar",
+      "name": "Topbar",
+      "path": "./src/stories/components/Topbar.stories.ts",
+      "stories": {
+        "puzzle-shell-components-topbar--default": {
+          "id": "puzzle-shell-components-topbar--default",
+          "name": "Default",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-topbar--with-logo-link": {
+          "id": "puzzle-shell-components-topbar--with-logo-link",
+          "name": "With Logo Link",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-topbar--with-menu-actions": {
+          "id": "puzzle-shell-components-topbar--with-menu-actions",
+          "name": "With Menu Actions",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

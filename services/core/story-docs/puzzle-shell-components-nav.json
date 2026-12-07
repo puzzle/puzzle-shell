@@ -1,0 +1,22 @@
+{
+  "components": {
+    "puzzle-shell-components-nav": {
+      "id": "puzzle-shell-components-nav",
+      "name": "Nav",
+      "path": "./src/stories/components/Nav.stories.ts",
+      "stories": {
+        "puzzle-shell-components-nav--one-level": {
+          "id": "puzzle-shell-components-nav--one-level",
+          "name": "One Level",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-nav--two-levels": {
+          "id": "puzzle-shell-components-nav--two-levels",
+          "name": "Two Levels",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

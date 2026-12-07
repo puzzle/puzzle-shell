@@ -1,0 +1,32 @@
+{
+  "components": {
+    "puzzle-shell-components-banner": {
+      "id": "puzzle-shell-components-banner",
+      "name": "Banner",
+      "path": "./src/stories/components/Banner.stories.ts",
+      "stories": {
+        "puzzle-shell-components-banner--with-search": {
+          "id": "puzzle-shell-components-banner--with-search",
+          "name": "With Search",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-banner--with-search-and-add-action": {
+          "id": "puzzle-shell-components-banner--with-search-and-add-action",
+          "name": "With Search And Add Action",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-banner--with-two-level-navigation": {
+          "id": "puzzle-shell-components-banner--with-two-level-navigation",
+          "name": "With Two Level Navigation",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "puzzle-shell-components-banner--with-one-level-navigation-and-search": {
+          "id": "puzzle-shell-components-banner--with-one-level-navigation-and-search",
+          "name": "With One Level Navigation And Search",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
