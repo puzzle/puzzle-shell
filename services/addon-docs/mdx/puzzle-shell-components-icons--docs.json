@@ -1,0 +1,18 @@
+{
+  "components": {
+    "puzzle-shell-components-icons--docs": {
+      "id": "puzzle-shell-components-icons--docs",
+      "name": "puzzle-shell-components-icons--docs",
+      "docs": {
+        "puzzle-shell-components-icons--docs": {
+          "id": "puzzle-shell-components-icons--docs",
+          "name": "Docs",
+          "path": "./src/stories/components/Icons.mdx",
+          "title": "Puzzle Shell/Components/Icons",
+          "content": "import { Meta } from \"@storybook/addon-docs/blocks\";\nimport { icons } from \"../../components/Icon\";\n\n<Meta title=\"Puzzle Shell/Components/Icons\" />\n\n# Icons\n\nThe Puzzle Shell uses the [Unicons](https://iconscout.com/unicons) icon set, which is Apache 2.0 licensed.\n\nIt provides the following basic set of icons via the `pzsh-icon` component:\n\n<div>\n  {Object.keys(icons).map((icon) => (\n    <div style={{ display: \"flex\", alignItems: \"center\" }} key={icon}>\n      <pzsh-icon name={icon} style={{ marginRight: \"0.7rem\" }} />\n      <code>{`<pzsh-icon name=\\\"${icon}\\\"></pzsh-icon>`}</code>\n    </div>\n  ))}\n</div>\n\nYou can grab additional icons from the [full list of icons](https://iconscout.com/unicons/explore/line) and use them as SVGs in your project.\n\n## Optimization\n\nWhen downloading icon SVGs, make sure to process them as follows:\n\n- Optimize them with [SVGOMG](https://jakearchibald.github.io/svgomg/):\n  - Copy the SVGs markup\n  - Goto [SVGOMG](https://jakearchibald.github.io/svgomg/) and use \"Paste markup\"\n  - Copy the reduced SVG (copy icon on the bottom right)\n- Replace all `fill=\"...\"` and `stroke=\"...\"` color values with `currentColor` for the icon to use the actual CSS color\n- Use the icon 🚀\n",
+          "summary": "# Icons The Puzzle Shell uses the [Unicons](https://iconscout.com/unicons) icon set, which..."
+        }
+      }
+    }
+  }
+}

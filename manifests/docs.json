@@ -1,0 +1,59 @@
+{
+  "v": 1,
+  "docs": {
+    "puzzle-shell-introduction--docs": {
+      "id": "puzzle-shell-introduction--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/puzzle-shell-introduction--docs.json#/components/puzzle-shell-introduction--docs/docs/puzzle-shell-introduction--docs"
+      },
+      "title": "Puzzle Shell/Introduction",
+      "summary": "# Welcome to Puzzle Shell This is the kitchen sink for the Puzzle Shell, the standard desi..."
+    },
+    "puzzle-shell-components-container--docs": {
+      "id": "puzzle-shell-components-container--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/puzzle-shell-components-container--docs.json#/components/puzzle-shell-components-container--docs/docs/puzzle-shell-components-container--docs"
+      },
+      "title": "Puzzle Shell/Components/Container",
+      "summary": "# Container The `pzsh-container` component is the top-level component that implements the ..."
+    },
+    "puzzle-shell-components-favicon--docs": {
+      "id": "puzzle-shell-components-favicon--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/puzzle-shell-components-favicon--docs.json#/components/puzzle-shell-components-favicon--docs/docs/puzzle-shell-components-favicon--docs"
+      },
+      "title": "Puzzle Shell/Components/Favicon",
+      "summary": "# Favicon The Favicon and its variations for the [Web Application Manifest](https://develo..."
+    },
+    "puzzle-shell-components-fonts--docs": {
+      "id": "puzzle-shell-components-fonts--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/puzzle-shell-components-fonts--docs.json#/components/puzzle-shell-components-fonts--docs/docs/puzzle-shell-components-fonts--docs"
+      },
+      "title": "Puzzle Shell/Components/Fonts",
+      "summary": "export function renderFontExample(fontFamily, fontWeight, fontStyle) # Fonts The Puzzle Sh..."
+    },
+    "puzzle-shell-components-icons--docs": {
+      "id": "puzzle-shell-components-icons--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/puzzle-shell-components-icons--docs.json#/components/puzzle-shell-components-icons--docs/docs/puzzle-shell-components-icons--docs"
+      },
+      "title": "Puzzle Shell/Components/Icons",
+      "summary": "# Icons The Puzzle Shell uses the [Unicons](https://iconscout.com/unicons) icon set, which..."
+    },
+    "puzzle-shell-components-logos--docs": {
+      "id": "puzzle-shell-components-logos--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/puzzle-shell-components-logos--docs.json#/components/puzzle-shell-components-logos--docs/docs/puzzle-shell-components-logos--docs"
+      },
+      "title": "Puzzle Shell/Components/Logos",
+      "summary": "# Logos ## Design & Color The logos of the applications or sites that use the Puzzle Shell..."
+    }
+  }
+}

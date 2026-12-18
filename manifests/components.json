@@ -1,0 +1,65 @@
+{
+  "v": 1,
+  "components": {
+    "puzzle-shell-components-banner": {
+      "id": "puzzle-shell-components-banner",
+      "name": "puzzle-shell-components-banner",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-components-banner.json#/components/puzzle-shell-components-banner"
+      }
+    },
+    "puzzle-shell-components-footer": {
+      "id": "puzzle-shell-components-footer",
+      "name": "puzzle-shell-components-footer",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-components-footer.json#/components/puzzle-shell-components-footer"
+      }
+    },
+    "puzzle-shell-components-hero": {
+      "id": "puzzle-shell-components-hero",
+      "name": "puzzle-shell-components-hero",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-components-hero.json#/components/puzzle-shell-components-hero"
+      }
+    },
+    "puzzle-shell-components-nav": {
+      "id": "puzzle-shell-components-nav",
+      "name": "puzzle-shell-components-nav",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-components-nav.json#/components/puzzle-shell-components-nav"
+      }
+    },
+    "puzzle-shell-components-topbar": {
+      "id": "puzzle-shell-components-topbar",
+      "name": "puzzle-shell-components-topbar",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-components-topbar.json#/components/puzzle-shell-components-topbar"
+      }
+    },
+    "puzzle-shell-examples-content-app-with-search": {
+      "id": "puzzle-shell-examples-content-app-with-search",
+      "name": "puzzle-shell-examples-content-app-with-search",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-examples-content-app-with-search.json#/components/puzzle-shell-examples-content-app-with-search"
+      }
+    },
+    "puzzle-shell-examples-web-app-with-navigation": {
+      "id": "puzzle-shell-examples-web-app-with-navigation",
+      "name": "puzzle-shell-examples-web-app-with-navigation",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-examples-web-app-with-navigation.json#/components/puzzle-shell-examples-web-app-with-navigation"
+      }
+    },
+    "puzzle-shell-examples-welcome-page": {
+      "id": "puzzle-shell-examples-welcome-page",
+      "name": "puzzle-shell-examples-welcome-page",
+      "stories": {
+        "$ref": "../services/core/story-docs/puzzle-shell-examples-welcome-page.json#/components/puzzle-shell-examples-welcome-page"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "custom-elements-manifest",
+    "durationMs": 0
+  }
+}

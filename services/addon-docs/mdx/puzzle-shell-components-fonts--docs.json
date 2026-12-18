@@ -1,0 +1,18 @@
+{
+  "components": {
+    "puzzle-shell-components-fonts--docs": {
+      "id": "puzzle-shell-components-fonts--docs",
+      "name": "puzzle-shell-components-fonts--docs",
+      "docs": {
+        "puzzle-shell-components-fonts--docs": {
+          "id": "puzzle-shell-components-fonts--docs",
+          "name": "Docs",
+          "path": "./src/stories/components/Fonts.mdx",
+          "title": "Puzzle Shell/Components/Fonts",
+          "content": "import { Meta } from \"@storybook/addon-docs/blocks\";\nimport \"../../utils/theme\";\n\nexport function renderFontExample(fontFamily, fontWeight, fontStyle) {\n  return (\n    <div\n      style={{\n        background: \"#edf1f3\",\n        padding: \"1rem 1rem 0\",\n        borderRadius: \"5px\",\n        marginBottom: \"3rem\",\n        overflow: \"hidden\",\n      }}\n    >\n      <div\n        style={{\n          fontFamily: `var(${fontFamily})`,\n          fontWeight,\n          fontStyle,\n          fontSize: \"40px\",\n        }}\n      >\n        The quick brown fox jumps over the lazy dog\n      </div>\n      <div\n        style={{\n          margin: \"0.75rem 0 0.25rem auto \",\n          width: \"max-content\",\n          fontSize: \"0.8rem\",\n          opacity: 0.6,\n        }}\n      >\n        font-family: var({fontFamily}); font-weight: {fontWeight}; font-style:{\" \"}\n        {fontStyle}\n      </div>\n    </div>\n  );\n}\n\n<Meta title=\"Puzzle Shell/Components/Fonts\" />\n\n# Fonts\n\nThe Puzzle Shell includes the following fonts:\n\n## Roboto\n\n{renderFontExample(\"--pzsh-font-family\", 400, 'normal')}\n\n{renderFontExample(\"--pzsh-font-family\", 400, 'italic')}\n\n{renderFontExample(\"--pzsh-font-family\", 500, 'normal')}\n\n{renderFontExample(\"--pzsh-font-family\", 500, 'italic')}\n\n## Roboto Mono\n\n{renderFontExample(\"--pzsh-monospace-font-family\", 400, 'normal')}\n\n{renderFontExample(\"--pzsh-monospace-font-family\", 500, 'normal')}\n\n## More Variants\n\nIf you need more variants, you can add them indiviually using the [fontsource.org](https://fontsource.org/) font packages.\n\nFor example, if you need a light variant, install the `@fontsource/roboto` package in your project and import the variant in your CSS:\n\n```css\nimport '@fontsource/roboto/300.css';\nimport '@fontsource/roboto/300-italic.css';\n```\n",
+          "summary": "export function renderFontExample(fontFamily, fontWeight, fontStyle) # Fonts The Puzzle Sh..."
+        }
+      }
+    }
+  }
+}

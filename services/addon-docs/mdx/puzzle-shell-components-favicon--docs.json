@@ -1,0 +1,18 @@
+{
+  "components": {
+    "puzzle-shell-components-favicon--docs": {
+      "id": "puzzle-shell-components-favicon--docs",
+      "name": "puzzle-shell-components-favicon--docs",
+      "docs": {
+        "puzzle-shell-components-favicon--docs": {
+          "id": "puzzle-shell-components-favicon--docs",
+          "name": "Docs",
+          "path": "./src/stories/components/Favicon.mdx",
+          "title": "Puzzle Shell/Components/Favicon",
+          "content": "import { Meta } from \"@storybook/addon-docs/blocks\";\n\n<Meta title=\"Puzzle Shell/Components/Favicon\" />\n\n# Favicon\n\nThe Favicon and its variations for the [Web Application Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) can be found here:\n\n{/* prettier-ignore */}\n<ul>\n  <li><a href=\"./images/favicon.ico\" target=\"_blank\">favicon.ico</a></li>\n  <li><a href=\"./images/icon.svg\" target=\"_blank\">icon.svg</a></li>\n  <li><a href=\"./images/apple-touch-icon-180x180.png\" target=\"_blank\">apple-touch-icon-180x180.png</a></li>\n  <li><a href=\"./images/pwa-64x64.png\" target=\"_blank\">pwa-64x64.png</a></li>\n  <li><a href=\"./images/pwa-192x192.png\" target=\"_blank\">pwa-192x192.png</a></li>\n  <li><a href=\"./images/pwa-512x512.png\" target=\"_blank\">pwa-512x512.png</a></li>\n  <li><a href=\"./images/maskable-icon-512x512.png\" target=\"_blank\">maskable-icon-512x512.png</a></li>\n</ul>\n\nYou can add them to your project and reference them in your HTML document within the `<head>`:\n\n```\n<link rel=\"icon\" href=\"/favicon.ico\" sizes=\"48x48\">\n<link rel=\"icon\" href=\"/icon.svg\" sizes=\"any\" type=\"image/svg+xml\">\n<link rel=\"apple-touch-icon\" href=\"/apple-touch-icon-180x180.png\">\n```\n\n...and in your Web Application Manifest file:\n\n```\n{\n  \"icons\": [\n    {\n      \"src\": \"pwa-64x64.png\",\n      \"sizes\": \"64x64\",\n      \"type\": \"image/png\"\n    },\n    {\n      \"src\": \"pwa-192x192.png\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/png\"\n    },\n    {\n      \"src\": \"pwa-512x512.png\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\"\n    },\n    {\n      \"src\": \"maskable-icon-512x512.png\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"maskable\"\n    }\n  ]\n}\n```\n",
+          "summary": "# Favicon The Favicon and its variations for the [Web Application Manifest](https://develo..."
+        }
+      }
+    }
+  }
+}

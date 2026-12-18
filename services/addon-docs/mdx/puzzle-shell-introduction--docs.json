@@ -1,0 +1,18 @@
+{
+  "components": {
+    "puzzle-shell-introduction--docs": {
+      "id": "puzzle-shell-introduction--docs",
+      "name": "puzzle-shell-introduction--docs",
+      "docs": {
+        "puzzle-shell-introduction--docs": {
+          "id": "puzzle-shell-introduction--docs",
+          "name": "Docs",
+          "path": "./src/stories/Introduction.mdx",
+          "title": "Puzzle Shell/Introduction",
+          "content": "import { Meta } from \"@storybook/addon-docs/blocks\";\n\n<Meta title=\"Puzzle Shell/Introduction\" />\n\n# Welcome to Puzzle Shell\n\nThis is the kitchen sink for the Puzzle Shell, the standard design for Puzzle tools.\n\n## Goals\n\nThe Puzzle Shell project strives for the following goals:\n\n- Integration of internal tools & solutions into the Puzzle identity\n- Uniform and consistent presentation with recognizability across tools & solutions\n- Providing a flexible construction kit without rigid specifications\n",
+          "summary": "# Welcome to Puzzle Shell This is the kitchen sink for the Puzzle Shell, the standard desi..."
+        }
+      }
+    }
+  }
+}
