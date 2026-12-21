@@ -11,7 +11,20 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 1
+    # Groups only apply to version updates by default, so security updates
+    # still come as individual PRs right away (no schedule, no cooldown).
+    # A dependency joins the first group that matches, so the non-major group
+    # comes first and the groups below it only shape major updates.
     groups:
+      non-major:
+        patterns:
+          - "*"
+        # lit is the only runtime dependency, its updates trigger a release
+        exclude-patterns:
+          - "lit"
+        update-types:
+          - "minor"
+          - "patch"
       storybook:
         patterns:
           - "@storybook/*"
